@@ -1,0 +1,29 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.db
+
+# Environment Variables
+.env
+**/.env
+
+# Node
+node_modules/
+
+# Chroma DB
+chroma_db/
+
+# Uploads
+uploads/
+downloads/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

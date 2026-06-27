@@ -1,0 +1,587 @@
+.app-container {
+
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 40px;
+}
+
+.glass-card {
+
+  width: 100%;
+
+  max-width: 850px;
+
+  background:
+    rgba(255,255,255,0.08);
+
+  backdrop-filter:
+    blur(20px);
+
+  border:
+    1px solid rgba(255,255,255,0.15);
+
+  border-radius: 30px;
+
+  padding: 50px;
+
+  text-align: center;
+
+  box-shadow:
+    0 15px 50px rgba(255,0,180,0.15);
+}
+
+.main-title {
+
+  font-size: 4rem;
+
+  font-weight: 800;
+
+  margin-bottom: 15px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ff5fd2,
+      #c084fc
+    );
+
+  -webkit-background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+
+  color: #d8b4fe;
+
+  margin-bottom: 40px;
+
+  font-size: 1.2rem;
+}
+
+.button-group {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 22px;
+}
+
+.ai-button {
+
+  border: none;
+
+  border-radius: 18px;
+
+  padding: 18px;
+
+  font-size: 1.1rem;
+
+  font-weight: 600;
+
+  color: white;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ec4899,
+      #8b5cf6
+    );
+
+  transition: all .3s ease;
+}
+
+.ai-button:hover {
+
+  transform:
+    translateY(-5px)
+    scale(1.02);
+
+  box-shadow:
+    0 15px 30px
+    rgba(236,72,153,.4);
+}
+
+input,
+textarea {
+
+  width: 100%;
+
+  padding: 14px;
+
+  border-radius: 14px;
+
+  border:
+    1px solid rgba(255,255,255,0.1);
+
+  background:
+    rgba(255,255,255,0.05);
+
+  color: white;
+
+  margin-top: 10px;
+}
+
+input::placeholder,
+textarea::placeholder {
+
+  color: #cbd5e1;
+}
+
+.page-title {
+
+  font-size: 3rem;
+
+  margin-bottom: 25px;
+}
+
+@media(max-width:768px){
+
+  .main-title{
+
+    font-size:2.5rem;
+  }
+
+  .glass-card{
+
+    padding:30px;
+  }
+}
+.page-input {
+
+  width: 100%;
+
+  padding: 18px;
+
+  border-radius: 16px;
+
+  border: none;
+
+  margin-top: 20px;
+
+  margin-bottom: 20px;
+
+  background:
+    rgba(255,255,255,0.08);
+
+  color: white;
+
+  font-size: 1rem;
+}
+
+.page-input::placeholder {
+
+  color: rgba(
+    255,
+    255,
+    255,
+    0.6
+  );
+}
+
+.upload-button {
+
+  width: 100%;
+
+  padding: 18px;
+
+  border: none;
+
+  border-radius: 16px;
+
+  color: white;
+
+  font-size: 1rem;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ec4899,
+      #8b5cf6
+    );
+
+  transition: .3s;
+}
+
+.upload-button:hover {
+
+  transform:
+    translateY(-3px);
+
+  box-shadow:
+    0 10px 30px
+    rgba(
+      236,
+      72,
+      153,
+      .35
+    );
+}
+
+.result-box {
+
+  margin-top: 30px;
+
+  text-align: left;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.06
+    );
+
+  color: white;
+}
+
+.back-button {
+
+  margin-top: 20px;
+
+  border: none;
+
+  padding: 14px 20px;
+
+  border-radius: 14px;
+
+  color: white;
+
+  cursor: pointer;
+
+  background:
+    linear-gradient(
+      135deg,
+      #8b5cf6,
+      #ec4899
+    );
+}
+.summary-box {
+
+    width: 100%;
+
+    min-height: 400px;
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.08
+    );
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    color: white;
+
+    line-height: 1.8;
+
+    text-align: left;
+
+    overflow-y: auto;
+}
+
+.summary-box h1,
+.summary-box h2,
+.summary-box h3 {
+
+    color: #ff7de9;
+
+    margin-bottom: 20px;
+}
+
+.summary-box strong {
+
+    color: white;
+
+    font-weight: 700;
+}
+
+.summary-box ul,
+.summary-box ol {
+
+    margin-left: 25px;
+}
+
+.summary-box p {
+
+    margin-bottom: 15px;
+}
+.difficulty-select {
+
+    width: 100%;
+
+    padding: 16px;
+
+    border: none;
+
+    border-radius: 16px;
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.08
+    );
+
+    color: white;
+
+    font-size: 16px;
+
+    outline: none;
+}
+
+.difficulty-select option {
+
+    background: #322c63;
+
+    color: white;
+}
+.summary-box h1,
+.summary-box h2,
+.summary-box h3 {
+
+    color: #ff7de9;
+
+    margin-bottom: 20px;
+}
+
+.summary-box strong {
+
+    color: white;
+
+    font-weight: 700;
+}
+
+.summary-box ul,
+.summary-box ol {
+
+    margin-left: 25px;
+}
+
+.summary-box p {
+
+    margin-bottom: 15px;
+}
+.summary-box {
+
+    width: 100%;
+
+    min-height: 400px;
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.08
+    );
+
+    border-radius: 24px;
+
+    padding: 35px;
+
+    color: white;
+
+    line-height: 2;
+
+    text-align: left;
+
+    overflow-y: auto;
+
+    font-size: 1.1rem;
+}
+
+/* Headings */
+
+.summary-box h1 {
+
+    color: #ff6adf;
+
+    font-size: 2.5rem;
+
+    margin-bottom: 20px;
+
+    font-weight: 800;
+}
+
+.summary-box h2 {
+
+    color: #ff7de9;
+
+    font-size: 2rem;
+
+    margin-top: 30px;
+
+    margin-bottom: 15px;
+
+    font-weight: 700;
+}
+
+.summary-box h3 {
+
+    color: #c084fc;
+
+    font-size: 1.5rem;
+
+    margin-top: 25px;
+
+    margin-bottom: 12px;
+
+    font-weight: 700;
+}
+
+/* Paragraphs */
+
+.summary-box p {
+
+    margin-bottom: 18px;
+
+    color: #f8fafc;
+}
+
+/* Bold Text */
+
+.summary-box strong {
+
+    color: white;
+
+    font-weight: 700;
+
+    background: rgba(
+        236,
+        72,
+        153,
+        0.15
+    );
+
+    padding: 2px 6px;
+
+    border-radius: 6px;
+}
+
+/* Lists */
+
+.summary-box ul {
+
+    margin-left: 25px;
+
+    margin-bottom: 20px;
+}
+
+.summary-box ol {
+
+    margin-left: 25px;
+
+    margin-bottom: 20px;
+}
+
+.summary-box li {
+
+    margin-bottom: 12px;
+}
+
+/* Code */
+
+.summary-box code {
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.1
+    );
+
+    padding: 3px 8px;
+
+    border-radius: 6px;
+
+    color: #f9a8d4;
+}
+
+/* Blockquotes */
+
+.summary-box blockquote {
+
+    border-left: 4px solid #ec4899;
+
+    padding-left: 15px;
+
+    margin: 20px 0;
+
+    color: #d8b4fe;
+}
+.flashcard-box {
+
+    margin-top: 25px;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.08
+    );
+
+    color: white;
+
+    text-align: left;
+
+    line-height: 1.9;
+}
+
+.flashcard-box strong {
+
+    color: #f472b6;
+
+    font-size: 1.1rem;
+}
+.interview-box {
+
+    margin-top: 25px;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.08
+    );
+
+    color: white;
+
+    text-align: left;
+
+    line-height: 2;
+}
+
+.interview-box h2 {
+
+    color: #fbbf24;
+}
+
+.interview-box strong {
+
+    color: #60a5fa;
+}
